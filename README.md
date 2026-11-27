@@ -47,6 +47,16 @@ thinking. A **hook** is a temporary listener/editor attached to a layer; it
 does not permanently edit model weights. **LoRA** is a small trainable adapter
 attached to a model instead of retraining all of its weights.
 
+The hook works like a temporary listener inside the model:
+
+```text
+Prompt
+→ Qwen thinks through layers 1–13
+→ hook catches layer 13's thought-numbers
+→ removes the refusal-arrow component
+→ Qwen continues generating
+```
+
 ## Day 1: finding the refusal direction
 
 ![Day 1 harmful-versus-harmless separation by layer](results/day1_layer_separation.png)
