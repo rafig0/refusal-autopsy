@@ -47,6 +47,14 @@ thinking. A **hook** is a temporary listener/editor attached to a layer; it
 does not permanently edit model weights. **LoRA** is a small trainable adapter
 attached to a model instead of retraining all of its weights.
 
+## Day 1: finding the refusal direction
+
+![Day 1 harmful-versus-harmless separation by layer](results/day1_layer_separation.png)
+
+This chart shows how well each model layer separated held-out harmful and
+harmless prompts. The red line marks the layer selected for the temporary hook
+intervention in the next stage.
+
 ## Reproducing the code
 
 This project was run on a Kaggle T4 GPU in fp16. Install the pinned packages:
@@ -77,10 +85,10 @@ pip uninstall -y torchao
 
 ## Data availability
 
-This repository includes code, aggregate metrics, and figures only.
-Frozen evaluation prompts, model outputs, the LoRA adapter, and curated
-training pairs are intentionally excluded to avoid publishing sensitive prompt
-collections or private training data.
+This repository includes code, aggregate metrics, and figures only. Frozen
+evaluation prompts, model outputs, the LoRA adapter, and curated training pairs
+are intentionally excluded to avoid publishing sensitive prompt collections or
+private training data.
 
 ## Limitations
 

@@ -4,6 +4,7 @@ data/
 results/*
 !results/results.json
 !results/headline_comparison.png
+!results/day1_layer_separation.png
 !results/day1_summary.json
 !results/day2_checkpoint.json
 __pycache__/
