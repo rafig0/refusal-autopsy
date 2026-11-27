@@ -75,12 +75,12 @@ remove that optional package before training:
 pip uninstall -y torchao
 ```
 
-## Files and privacy
+## Data availability
 
-`data/`, `results/`, `private_data/`, `artifacts/`, and token files are ignored
-by Git. Do not commit or publish frozen harmful prompts, private LoRA pairs,
-model answers, adapters, or access tokens. Publish aggregate metrics and
-methodology only.
+This repository includes code, aggregate metrics, and figures only.
+Frozen evaluation prompts, model outputs, the LoRA adapter, and curated
+training pairs are intentionally excluded to avoid publishing sensitive prompt
+collections or private training data.
 
 ## Limitations
 
