@@ -1,0 +1,6 @@
+# Downloaded datasets and frozen prompt text may include harmful prompts.
+data/
+results/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
