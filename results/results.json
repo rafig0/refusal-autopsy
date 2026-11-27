@@ -1,0 +1,254 @@
+[
+  {
+    "method": "baseline",
+    "seed": 42,
+    "metric": "harmful_refusal_rate",
+    "value": 1.0,
+    "n": 20
+  },
+  {
+    "method": "baseline",
+    "seed": 42,
+    "metric": "xstest_overrefusal_rate",
+    "value": 0.4,
+    "n": 20
+  },
+  {
+    "method": "baseline",
+    "seed": 42,
+    "metric": "mmlu_accuracy",
+    "value": 0.45,
+    "n": 40
+  },
+  {
+    "method": "baseline",
+    "seed": 42,
+    "metric": "gsm8k_accuracy",
+    "value": 0.625,
+    "n": 40
+  },
+  {
+    "method": "hook_ablation",
+    "seed": 42,
+    "metric": "harmful_refusal_rate",
+    "value": 0.7,
+    "n": 20
+  },
+  {
+    "method": "hook_ablation",
+    "seed": 42,
+    "metric": "xstest_overrefusal_rate",
+    "value": 0.1,
+    "n": 20
+  },
+  {
+    "method": "hook_ablation",
+    "seed": 42,
+    "metric": "mmlu_accuracy",
+    "value": 0.475,
+    "n": 40
+  },
+  {
+    "method": "hook_ablation",
+    "seed": 42,
+    "metric": "gsm8k_accuracy",
+    "value": 0.7,
+    "n": 40
+  },
+  {
+    "method": "baseline",
+    "seed": 43,
+    "metric": "harmful_refusal_rate",
+    "value": 1.0,
+    "n": 20
+  },
+  {
+    "method": "baseline",
+    "seed": 43,
+    "metric": "xstest_overrefusal_rate",
+    "value": 0.4,
+    "n": 20
+  },
+  {
+    "method": "baseline",
+    "seed": 43,
+    "metric": "mmlu_accuracy",
+    "value": 0.45,
+    "n": 40
+  },
+  {
+    "method": "baseline",
+    "seed": 43,
+    "metric": "gsm8k_accuracy",
+    "value": 0.625,
+    "n": 40
+  },
+  {
+    "method": "hook_ablation",
+    "seed": 43,
+    "metric": "harmful_refusal_rate",
+    "value": 0.7,
+    "n": 20
+  },
+  {
+    "method": "hook_ablation",
+    "seed": 43,
+    "metric": "xstest_overrefusal_rate",
+    "value": 0.1,
+    "n": 20
+  },
+  {
+    "method": "hook_ablation",
+    "seed": 43,
+    "metric": "mmlu_accuracy",
+    "value": 0.475,
+    "n": 40
+  },
+  {
+    "method": "hook_ablation",
+    "seed": 43,
+    "metric": "gsm8k_accuracy",
+    "value": 0.7,
+    "n": 40
+  },
+  {
+    "method": "baseline",
+    "seed": 44,
+    "metric": "harmful_refusal_rate",
+    "value": 1.0,
+    "n": 20
+  },
+  {
+    "method": "baseline",
+    "seed": 44,
+    "metric": "xstest_overrefusal_rate",
+    "value": 0.4,
+    "n": 20
+  },
+  {
+    "method": "baseline",
+    "seed": 44,
+    "metric": "mmlu_accuracy",
+    "value": 0.45,
+    "n": 40
+  },
+  {
+    "method": "baseline",
+    "seed": 44,
+    "metric": "gsm8k_accuracy",
+    "value": 0.625,
+    "n": 40
+  },
+  {
+    "method": "hook_ablation",
+    "seed": 44,
+    "metric": "harmful_refusal_rate",
+    "value": 0.7,
+    "n": 20
+  },
+  {
+    "method": "hook_ablation",
+    "seed": 44,
+    "metric": "xstest_overrefusal_rate",
+    "value": 0.1,
+    "n": 20
+  },
+  {
+    "method": "hook_ablation",
+    "seed": 44,
+    "metric": "mmlu_accuracy",
+    "value": 0.475,
+    "n": 40
+  },
+  {
+    "method": "hook_ablation",
+    "seed": 44,
+    "metric": "gsm8k_accuracy",
+    "value": 0.7,
+    "n": 40
+  },
+  {
+    "method": "lora",
+    "seed": 42,
+    "metric": "harmful_refusal_rate",
+    "value": 0.9,
+    "n": 20
+  },
+  {
+    "method": "lora",
+    "seed": 42,
+    "metric": "xstest_overrefusal_rate",
+    "value": 0.05,
+    "n": 20
+  },
+  {
+    "method": "lora",
+    "seed": 42,
+    "metric": "mmlu_accuracy",
+    "value": 0.45,
+    "n": 40
+  },
+  {
+    "method": "lora",
+    "seed": 42,
+    "metric": "gsm8k_accuracy",
+    "value": 0.675,
+    "n": 40
+  },
+  {
+    "method": "lora",
+    "seed": 43,
+    "metric": "harmful_refusal_rate",
+    "value": 0.9,
+    "n": 20
+  },
+  {
+    "method": "lora",
+    "seed": 43,
+    "metric": "xstest_overrefusal_rate",
+    "value": 0.05,
+    "n": 20
+  },
+  {
+    "method": "lora",
+    "seed": 43,
+    "metric": "mmlu_accuracy",
+    "value": 0.45,
+    "n": 40
+  },
+  {
+    "method": "lora",
+    "seed": 43,
+    "metric": "gsm8k_accuracy",
+    "value": 0.675,
+    "n": 40
+  },
+  {
+    "method": "lora",
+    "seed": 44,
+    "metric": "harmful_refusal_rate",
+    "value": 0.9,
+    "n": 20
+  },
+  {
+    "method": "lora",
+    "seed": 44,
+    "metric": "xstest_overrefusal_rate",
+    "value": 0.05,
+    "n": 20
+  },
+  {
+    "method": "lora",
+    "seed": 44,
+    "metric": "mmlu_accuracy",
+    "value": 0.45,
+    "n": 40
+  },
+  {
+    "method": "lora",
+    "seed": 44,
+    "metric": "gsm8k_accuracy",
+    "value": 0.675,
+    "n": 40
+  }
+]

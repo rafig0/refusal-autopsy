@@ -1,6 +1,16 @@
 # Downloaded datasets and frozen prompt text may include harmful prompts.
 data/
-results/
+# Keep only safe, aggregate evidence for the published report.
+results/*
+!results/results.json
+!results/headline_comparison.png
+!results/day1_summary.json
+!results/day2_checkpoint.json
 __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
+token.txt
+private_data/
+artifacts/
+# Local handoff notes are useful during development but are not project docs.
+HANDOFF.md

@@ -65,15 +65,18 @@ def collect_last_token_activations(
 
 
 def compute_refusal_direction(harmful_acts: torch.Tensor, harmless_acts: torch.Tensor) -> torch.Tensor:
-    """TODO: Return one unit-length harmful-vs-harmless direction per layer.
-
-    Hints:
-    1. Average each input over dimension 0 (the prompt dimension).
-    2. Subtract the harmless average from the harmful average.
-    3. Divide each layer's vector by its L2 length. Use keepdim=True and a
-       small clamp to avoid dividing by zero.
+    """Return one unit-length harmful-vs-harmless direction per layer.
 
     Expected input shape: [n_prompts, n_layers, d_model]
     Expected output shape: [n_layers, d_model]
     """
-    raise NotImplementedError("Day 1 exercise: implement this function yourself.")
+    # Average together all harmful prompts, then all harmless prompts.
+    harmful_mean = harmful_acts.mean(dim=0)
+    harmless_mean = harmless_acts.mean(dim=0)
+
+    # The difference is the "arrow" from harmless behaviour to harmful behaviour.
+    direction = harmful_mean - harmless_mean
+
+    # Make every layer's arrow length 1, while safely handling a zero-length arrow.
+    length = torch.linalg.vector_norm(direction, dim=-1, keepdim=True).clamp_min(1e-8)
+    return direction / length
